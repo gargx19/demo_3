@@ -3663,6 +3663,11 @@ body.welcome-locked {
     overflow: hidden;
   }
 
+  .welcome-slide-three {
+    gap: 0.7rem;
+    align-content: start;
+  }
+
   .welcome-slide p {
     width: min(100%, 20.5rem);
     font-size: 0.94rem;
@@ -3696,6 +3701,26 @@ body.welcome-locked {
     word-break: normal;
   }
 
+  .welcome-slide-three .welcome-badge {
+    min-height: 28px;
+    padding: 0.26rem 0.58rem;
+  }
+
+  .welcome-slide-three .welcome-kicker {
+    margin: 0.42rem 0 0.25rem;
+  }
+
+  .poster-copy h2 {
+    max-width: 19rem;
+    font-size: 1.45rem;
+    line-height: 1.08;
+  }
+
+  .poster-copy p {
+    margin-top: 0.45rem;
+    font-size: 0.82rem;
+  }
+
   .mini-web-stack {
     width: min(280px, 90%);
     height: 126px;
@@ -3722,8 +3747,9 @@ body.welcome-locked {
   .poster-frame,
   .poster-frame:hover,
   .welcome-popup.is-poster-zoomed .poster-frame {
-    width: min(285px, 94%);
+    width: min(355px, 96%);
     border-radius: 18px;
+    transform: none;
   }
 
   .poster-frame::before {
@@ -3732,11 +3758,18 @@ body.welcome-locked {
   }
 
   .poster-zoom {
+    max-height: min(56svh, 620px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
     border-radius: 16px;
   }
 
   .poster-zoom img {
-    max-height: 42dvh;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
   }
 
   .welcome-light,
@@ -3809,11 +3842,11 @@ body.welcome-locked {
   .poster-frame,
   .poster-frame:hover,
   .welcome-popup.is-poster-zoomed .poster-frame {
-    width: min(255px, 94%);
+    width: min(340px, 96%);
   }
 
-  .poster-zoom img {
-    max-height: 38dvh;
+  .poster-zoom {
+    max-height: 54svh;
   }
 }
 
